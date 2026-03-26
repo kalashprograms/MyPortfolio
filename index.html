@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kalash Bhargava — B.Tech CSE student, Java developer, and space enthusiast. Explore my cosmic portfolio.">
+  <title>Kalash Bhargava | Deep Space Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <!-- Canvas Layers -->
+  <canvas id="starfield-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#about" class="nav-logo">KB.</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Missions</a></li>
+        <li><a href="#interests">Cosmos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-toggle" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero section" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-tag">Welcome to my universe</p>
+        <h1 class="hero-name">
+          I'm <span class="gradient-text">Kalash Bhargava</span>
+        </h1>
+        <p class="hero-tagline">
+          <span class="typed-text" id="typed-output"></span><span class="cursor-blink">|</span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Launch Missions <span class="btn-icon">🚀</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            Contact Me <span class="btn-icon">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// Transmission Received</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image-wrapper">
+            <img src="profile.jpg" alt="Kalash Bhargava" class="about-avatar">
+          </div>
+          <div class="about-float-card">
+            <div class="stat-number">19</div>
+            <div class="stat-label">Years Old</div>
+          </div>
+        </div>
+        <div class="about-content reveal reveal-delay-2">
+          <h3>Navigating the Digital Cosmos</h3>
+          <p>
+            Hey! I'm <strong>Kalash Bhargava</strong>, a passionate Computer Science student currently pursuing my 
+            <strong>B.Tech in CSE</strong> from <strong>Oriental Institute of Science & Technology</strong>. 
+            I'm on a mission to explore the vast universe of technology, one line of code at a time.
+          </p>
+          <p>
+            Beyond code, I'm fascinated by the mysteries of the cosmos — from black holes to the expansion of the universe. 
+            When I'm not debugging, you can find me reading about cosmology, following geopolitics, 
+            or binge-watching Marvel movies. 🎬
+          </p>
+          <div class="about-details">
+            <div class="about-detail-item">
+              <div class="detail-icon">🎂</div>
+              <div class="detail-text">
+                <span class="label">Date of Birth</span>
+                <span class="value">22 February 2006</span>
+              </div>
+            </div>
+            <div class="about-detail-item">
+              <div class="detail-icon">🎓</div>
+              <div class="detail-text">
+                <span class="label">Education</span>
+                <span class="value">B.Tech CSE</span>
+              </div>
+            </div>
+            <div class="about-detail-item">
+              <div class="detail-icon">📍</div>
+              <div class="detail-text">
+                <span class="label">Institute</span>
+                <span class="value">OIST</span>
+              </div>
+            </div>
+            <div class="about-detail-item">
+              <div class="detail-icon">💫</div>
+              <div class="detail-text">
+                <span class="label">Status</span>
+                <span class="value">Unmarried</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// Skill Arsenal</p>
+        <h2 class="section-title">Technologies I Command</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-grid">
+        <!-- Java -->
+        <div class="skill-card reveal reveal-delay-1">
+          <div class="skill-icon java">☕</div>
+          <h3>Java Programming</h3>
+          <p>Strong command in Java with deep understanding of OOPs, collections, multithreading, and application development. Building robust solutions with clean, efficient code.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">Collections</span>
+            <span class="skill-tag">Multithreading</span>
+            <span class="skill-tag">JVM</span>
+          </div>
+        </div>
+        <!-- DSA -->
+        <div class="skill-card reveal reveal-delay-2">
+          <div class="skill-icon dsa">🧩</div>
+          <h3>Data Structures & Algorithms</h3>
+          <p>Currently mastering DSA using Java — arrays, linked lists, trees, graphs, dynamic programming, and more. Sharpening problem-solving skills one challenge at a time.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Arrays</span>
+            <span class="skill-tag">Trees</span>
+            <span class="skill-tag">Graphs</span>
+            <span class="skill-tag">DP</span>
+          </div>
+        </div>
+        <!-- GenAI -->
+        <div class="skill-card reveal reveal-delay-3">
+          <div class="skill-icon genai">🤖</div>
+          <h3>Generative AI</h3>
+          <p>Completed NVIDIA's Generative AI course, exploring the frontiers of AI — from LLMs to prompt engineering. Bridging the gap between human creativity and machine intelligence.</p>
+          <div class="skill-tags">
+            <span class="skill-tag">NVIDIA Certified</span>
+            <span class="skill-tag">LLMs</span>
+            <span class="skill-tag">Prompt Engineering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS / MISSIONS ============ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// Mission Logs</p>
+        <h2 class="section-title">Project Missions</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Mission 1 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-thumbnail">
+            <span class="placeholder-icon">🌌</span>
+            <span class="mission-badge">Mission 01</span>
+          </div>
+          <div class="project-info">
+            <h3>Java Console Applications</h3>
+            <p>Built multiple console-based applications in Java, demonstrating OOP principles, file handling, and clean architecture patterns.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>OOP</span>
+              <span>File I/O</span>
+            </div>
+            <a href="#" class="project-link">
+              View Mission <span>→</span>
+            </a>
+          </div>
+        </div>
+        <!-- Mission 2 -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-thumbnail">
+            <span class="placeholder-icon">🧠</span>
+            <span class="mission-badge">Mission 02</span>
+          </div>
+          <div class="project-info">
+            <h3>DSA Problem Solver</h3>
+            <p>A collection of optimized algorithmic solutions tackling classic and advanced data structure challenges using Java.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Algorithms</span>
+              <span>DSA</span>
+            </div>
+            <a href="#" class="project-link">
+              View Mission <span>→</span>
+            </a>
+          </div>
+        </div>
+        <!-- Mission 3 -->
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-thumbnail">
+            <span class="placeholder-icon">🤖</span>
+            <span class="mission-badge">Mission 03</span>
+          </div>
+          <div class="project-info">
+            <h3>GenAI Explorations</h3>
+            <p>Hands-on experiments with generative AI models, prompt engineering techniques, and NVIDIA's AI toolkit during the certification course.</p>
+            <div class="project-tech">
+              <span>GenAI</span>
+              <span>NVIDIA</span>
+              <span>Python</span>
+            </div>
+            <a href="#" class="project-link">
+              View Mission <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INTERESTS ============ -->
+  <section class="interests section" id="interests">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// Beyond the Code</p>
+        <h2 class="section-title">My Universe of Interests</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="interests-grid">
+        <div class="interest-card reveal reveal-delay-1">
+          <span class="interest-icon">🔭</span>
+          <h4>Cosmology</h4>
+          <p>Fascinated by the origins and fate of our universe — dark matter, multiverse theories, and the cosmic web.</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-2">
+          <span class="interest-icon">🌌</span>
+          <h4>Astronomy</h4>
+          <p>From pulsars to exoplanets, I love exploring the wonders of space and the stories behind the stars.</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-3">
+          <span class="interest-icon">🌍</span>
+          <h4>Geopolitics</h4>
+          <p>Keeping an eye on global affairs, international relations, and how nations shape the world we live in.</p>
+        </div>
+        <div class="interest-card reveal reveal-delay-4">
+          <span class="interest-icon">🦸</span>
+          <h4>Marvel Cinematic Universe</h4>
+          <p>Die-hard Marvel fan! From Iron Man's first suit to the multiverse saga — I've watched them all.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-content reveal">
+        <p class="section-tag">// Open Channel</p>
+        <h2>Let's Connect Across the Galaxy</h2>
+        <p>Got a mission proposal, a collaboration idea, or just want to talk about the cosmos? I'm all ears. Let's build something interstellar together.</p>
+        <div class="contact-info-cards">
+          <a href="mailto:bhargavakalash@gmail.com" class="contact-info-card">
+            <span class="contact-info-icon">📧</span>
+            <span class="contact-info-label">Email</span>
+            <span class="contact-info-value">bhargavakalash@gmail.com</span>
+          </a>
+          <a href="tel:+917987344005" class="contact-info-card">
+            <span class="contact-info-icon">📱</span>
+            <span class="contact-info-label">Phone</span>
+            <span class="contact-info-value">+91 7987344005</span>
+          </a>
+        </div>
+        <div class="contact-buttons">
+          <a href="mailto:bhargavakalash@gmail.com" class="btn btn-primary">
+            Send Transmission <span class="btn-icon">📡</span>
+          </a>
+          <a href="#" class="btn btn-secondary">
+            Download Resume <span class="btn-icon">📄</span>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-link" title="GitHub">💻</a>
+          <a href="#" class="social-link" title="LinkedIn">🔗</a>
+          <a href="#" class="social-link" title="Twitter">🐦</a>
+          <a href="#" class="social-link" title="Instagram">📷</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>Crafted with <span class="heart">♥</span> by Kalash Bhargava — Orbiting in the Digital Cosmos © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
